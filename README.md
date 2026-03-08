@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**Demiomotee/demiomotee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a UI/UX designer and engineering student who enjoys designing intuitive digital experiences and bringing them to life through code.
 
-Here are some ideas to get you started:
+- 🎨 I design clean, user-centered interfaces
+- 💻 I turn designs into functional digital products
+- 🌱 I’m currently learning more about product development and front-end technologies
+- 👯 I’m open to collaborating on design, web and product projects
+- 💬 Ask me about UI/UX design, product thinking and creative problem solving
+- ⚡ Fun fact: I enjoy turning complex ideas into simple and thoughtful experiences
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- Design: Figma, Photoshop 
+- Frontend: HTML, CSS, JavaScript, React, React-Native, Node-js  
+- Other: Git, GitHub
+
+### 📫 Connect with me
+- Portfolio: https://demiomotee.framer.website/
